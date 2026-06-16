@@ -1,3 +1,7 @@
+#Jessica Andryani F55123051
+
+
+
 # Analisis Tingkat Akurasi Prediksi Regresi Linear Sederhana pada Dataset Gaji Karyawan di Indonesia
 
 Dokumentasi proyek ini disusun sebagai laporan Tugas Akhir (UAS) Mata Kuliah **Statistika dan Probabilitas** - Program Studi Teknik Informatika. Proyek ini berfokus pada penerapan algoritma *Machine Learning* Regresi Linear Sederhana untuk memodelkan dan memprediksi pengaruh masa pengalaman kerja terhadap nominal gaji karyawan di Indonesia menggunakan pendekatan Pemrograman Berorientasi Objek (OOP).
