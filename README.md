@@ -6,14 +6,14 @@
 
 Dokumentasi proyek ini disusun sebagai laporan Tugas Akhir (UAS) Mata Kuliah **Statistika dan Probabilitas** - Program Studi Teknik Informatika. Proyek ini berfokus pada penerapan algoritma *Machine Learning* Regresi Linear Sederhana untuk memodelkan dan memprediksi pengaruh masa pengalaman kerja terhadap nominal gaji karyawan di Indonesia menggunakan pendekatan Pemrograman Berorientasi Objek (OOP).
 
-## 📌 1. Latar Belakang & Sumber Data
+##1. Latar Belakang & Sumber Data
 Dataset yang digunakan dalam eksperimen ini berasal dari kompetisi data bergengsi **Data Analytic FindIT 2022** yang diselenggarakan oleh Departemen Teknik Elektro dan Teknologi Informasi, **Universitas Gadjah Mada (UGM)**, Indonesia. 
 
 Data mentah ini merupakan hasil *web scraping* dari berbagai situs lowongan kerja aktif di Indonesia dengan total **34.746 baris data**. Karakteristik data ini mencerminkan kondisi riil bursa kerja di Indonesia, sehingga memberikan nilai analisis statistik yang sangat objektif dan aplikatif.
 
 ---
 
-## 🏗️ 2. Arsitektur Kode Berbasis Pemrograman Berorientasi Objek (OOP)
+##2. Arsitektur Kode Berbasis Pemrograman Berorientasi Objek (OOP)
 Untuk memenuhi standar rekayasa perangkat lunak (*Software Engineering*) di bidang Teknik Informatika, kode program dirancang menggunakan paradigma OOP, bukan sekadar skrip prosedural biasa. Kode dibagi menjadi 3 *Class* utama yang modular:
 1. `DataHandler`: Bertanggung jawab penuh atas manajemen data, pembersihan *missing values*, transformasi fitur menggunakan *Regular Expression*, dan pembagian dataset.
 2. `SalaryPredictor`: Bertanggung jawab atas proses pelatihan model (*fitting*) menggunakan metode *Ordinary Least Squares* (OLS) serta kalkulasi metrik pengujian akurasi.
@@ -21,7 +21,7 @@ Untuk memenuhi standar rekayasa perangkat lunak (*Software Engineering*) di bida
 
 ---
 
-## ⚙️ 3. Spesifikasi Lingkungan Pengembangan (Requirements)
+##3. Spesifikasi Lingkungan Pengembangan (Requirements)
 Proyek ini dikembangkan menggunakan **Python 3.10** di dalam lingkungan virtual (*environment*) Miniconda (`tugas_statistika`). Berikut adalah daftar pustaka kode (*library*) yang wajib terpasang:
 * `pandas` (Manajemen data tabel)
 * `numpy` (Komputasi array numerik)
@@ -31,7 +31,7 @@ Proyek ini dikembangkan menggunakan **Python 3.10** di dalam lingkungan virtual 
 
 ---
 
-## 🔄 4. Alur Kerja Sistem & Penjelasan Kode (Pipeline Eksperimen)
+##4. Alur Kerja Sistem & Penjelasan Kode (Pipeline Eksperimen)
 
 Proyek ini dijalankan melalui 5 tahapan komputasi yang terstruktur di dalam Jupyter Notebook:
 
@@ -54,7 +54,7 @@ Sistem dilengkapi dengan fungsi khusus `simulasi_prediksi_gaji()` untuk melakuka
 
 ---
 
-## 📊 5. Hasil Pemodelan & Analisis Komputasi Statistika
+##5. Hasil Pemodelan & Analisis Komputasi Statistika
 
 ### A. Persamaan Regresi Linear Sederhana
 Berdasarkan fase *training*, model komputasi berhasil menyusun persamaan matematika regresi sebagai berikut:
@@ -75,13 +75,14 @@ Akurasi performa model diuji secara ketat menggunakan data uji (*test set*) deng
 
 ---
 
-## 📈 6. Visualisasi Hasil Eksperimen
+##6. Visualisasi Hasil Eksperimen
 Hasil visualisasi grafik menunjukkan persebaran data latih yang padat yang berhasil ditembus secara presisi oleh garis tren linear positif (garis merah). Berkas gambar grafik ini diperbarui secara otomatis setiap kali program dijalankan dan disimpan dengan nama:
-📌 `hasil_regresi_gaji.png`
+`hasil_regresi_gaji.png`
+![Grafik Regresi Gaji Indonesia](hasil_regresi_gaji.png)
 
 ---
 
-## 🚀 7. Contoh Hasil Uji Coba Prediksi (Output Sistem)
+##7. Contoh Hasil Uji Coba Prediksi (Output Sistem)
 Berikut adalah visualisasi log output ketika fungsi simulasi pada Tahap 5 dieksekusi oleh sistem:
 ```text
 HASIL UJI COBA PREDIKSI:
@@ -101,6 +102,6 @@ HASIL UJI COBA PREDIKSI:
    - Estimasi Gaji Sistem  : Rp 22,584,481.85
 --------------------------------------------------
 
-## 🔗 Referensi & Sumber Data
+##Referensi & Sumber Data
 * **Dataset Asli Kaggle:** [Job Description and Salary in Indonesia](https://www.kaggle.com/datasets/canggih/jog-description-and-salary-in-indonesia) oleh Canggih.
 * **Penyelenggara Kompetisi:** Data Analytic Competition FindIT 2022, Departemen Teknik Elektro dan Teknologi Informasi, Universitas Gadjah Mada (UGM), Indonesia.
